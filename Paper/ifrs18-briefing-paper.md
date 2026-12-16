@@ -15,7 +15,7 @@ IFRS 18 replaces IAS 1. SECP has made it compulsory for annual periods beginning
 
 - **Timing.** Saher's first IFRS 18 year ends 30 June 2028. The current year, ending 30 June 2027, will be restated as the comparative, so data must be captured on the new basis now.
 - **Profit.** Operating profit falls from 1,845 to 1,665 because investment income moves out of it. Profit before tax stays at 1,510.
-- **EBITDA.** On the IFRS 18 basis the measure is 1,965, previously 2,145. Its label needs a decision.
+- **EBITDA.** On the IFRS 18 basis the measure is 1,965, previously 2,145, and is relabelled "operating profit before depreciation and amortisation".
 - **Covenant.** The internal estimate of cover falls from 5.23× to 4.79× against the 4× minimum.
 - **Adjusted profit after tax** becomes an audited MPM, in annual and quarterly reports.
 - **Early adoption** is not recommended.
@@ -101,7 +101,7 @@ The assessment must rest on evidence, not assertion [IFRS 18.B33]. For example, 
 - **How performance is measured:** gross profit and EBITDA are measured on trading.
 - **Lending:** Saher borrows but does not lend to customers.
 
-Management should confirm this assessment. On this basis the general rules apply:
+Management has confirmed that Saher's main business activity is the sale of packaged food and personal care products to retailers and wholesalers. So the general rules apply:
 
 - **Operating** is the residual category [IFRS 18.52]. It includes gains on disposal of property, plant and equipment [IFRS 18.B60(a)].
 - **Investing** covers income and expenses from associates, cash and cash equivalents, and other assets that generate a return largely independently [IFRS 18.53].
@@ -216,7 +216,7 @@ On the supplied figures, no line item outside the operating category includes an
 
 **The label.** IFRS 18 requires labels that faithfully represent the item [IFRS 18.43]. ESMA's view is that this subtotal should be called "EBITDA" only if that label accurately describes it. Its example of an accurate label is a company with no investing income [ESMA, Public Statement on IFRS 18, p. 8]. Saher has 180 of investing income outside the measure, so "EBITDA" may not describe it accurately.
 
-**Recommendation:** label it **"operating profit before depreciation and amortisation"** in the financial statements and investor material. The term loan's "EBITDA" continues to follow the loan agreement (section 8.2).
+**Label adopted:** **"operating profit before depreciation and amortisation"**, in the financial statements and investor material. "Adjusted EBITDA" was considered and rejected: it still implies EBITDA, and "adjusted" suggests management adjustments, which could lead to MPM treatment and confusion with Adjusted profit after tax. The term loan's "EBITDA" continues to follow the loan agreement (section 8.2).
 
 ### 8.2 Loan covenant: illustrative internal analysis
 
@@ -271,9 +271,9 @@ The cash amounts are the supplied cash figures. They differ from the profit or l
 
 **Decisions needed now:**
 
-1. **Confirm that Saher has no specified main business activity** (section 6.1).
-2. **Approve the category mapping** in the appendix.
-3. **Approve the redefinition of EBITDA** as IFRS 18 operating profit plus depreciation and amortisation, and **choose its label**. The recommended label is "operating profit before depreciation and amortisation".
+1. **Approve the category mapping** in the appendix. It rests on the confirmed assessment that Saher has no specified main business activity (section 6.1).
+2. **Note the cash flow effects** in section 8.4 before the investor message is used.
+3. **Approve the redefinition of EBITDA** as IFRS 18 operating profit plus depreciation and amortisation (1,965), labelled **"operating profit before depreciation and amortisation"**. Do not call it "EBITDA" or "Adjusted EBITDA" in the financial statements or investor material (section 8.1).
 4. **Approve Adjusted PAT as an MPM**, and choose the tax-effect method under IFRS 18.B141.
 5. **Do not adopt early.** Early adoption is permitted [IFRS 18.C1], but it is not recommended, for three reasons:
    - the comparative year is already under way and must be restated either way
@@ -295,11 +295,10 @@ The cash amounts are the supplied cash figures. They differ from the profit or l
 
 1. **Tax rate for Adjusted PAT.** The 29.8% rate is an assumption, not supplied data; the method under IFRS 18.B141 is still to be chosen. The result of 1,039 is illustrative.
 2. **Split of depreciation and employee benefits by line item.** Illustrative, agreed for this paper only.
-3. **Specified main business activity.** The assessment in section 6.1 is based on the supplied figures and needs management's confirmation.
-4. **WPPF and WWF.** No ICAP or other Pakistan source was found on whether these charges fall within IAS 12. The IASB exposure draft ED/2026/2 was read in secondary reports (IAS Plus, DRSC), not in the IASB's own document.
-5. **Loan agreement.** Not available, so the covenant numerator, denominator and any adjustments are not confirmed.
-6. **Differences between cash and profit or loss amounts** for interest are not explained by the supplied data.
-7. **ICAP.** No ICAP publication on IFRS 18 was opened.
+3. **WPPF and WWF.** No ICAP or other Pakistan source was found on whether these charges fall within IAS 12. The IASB exposure draft ED/2026/2 was read in secondary reports (IAS Plus, DRSC), not in the IASB's own document.
+4. **Loan agreement.** Not available, so the covenant numerator, denominator and any adjustments are not confirmed.
+5. **Differences between cash and profit or loss amounts** for interest are not explained by the supplied data.
+6. **ICAP.** No ICAP publication on IFRS 18 was opened.
 
 **Checked against the IFRS Foundation's own text:**
 - IFRS 18 paragraphs 1, 4, 41–43, 47, 49, 52, 53, 59–61, 67, 69, 82, 83, 117, 118, 122, 123, B33–B35, B53, B54, B60, B65, B141, C1–C5 and C8

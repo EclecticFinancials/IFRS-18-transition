@@ -85,8 +85,8 @@ Done when the CFO of Saher could decide the IFRS 18 transition actions from this
 | 14 | Early adoption (added in v3) | Do **not** adopt early. User's reasons: the 2027 comparative year is already under way and needs restating either way; early adoption gives investors no clear benefit; and the finance team needs the time to set up systems, mapping and MPM reconciliations and to agree the covenant position with the bank. |
 | 15 | Tax rate for Adjusted PAT (amended in v3) | 29.8% (450 / 1,510) is Claude's assumption, not a given figure: show it as an assumption, label the result illustrative, list it under "points not verified". |
 | 16 | Specified expenses by function line (added in v3) | Use the given totals. Any split by line item must be illustrative, clearly labelled, and approved by the user before use. **Approved in round 3:** depreciation 280 = cost of sales 60 / distribution 190 / administrative 30; employee benefits 1,150 = cost of sales 250 / distribution 550 / administrative 350; labelled illustrative. |
-| 17 | Specified main business activity (raised by ChatGPT review, finding 4) | **Pending user confirmation.** Proposed: Saher has none (revenue entirely from product sales; investment returns 255 = 1.4% of revenue; no lending to customers). |
-| 18 | Label for the redefined EBITDA (raised by ChatGPT review, finding 1) | **Pending user confirmation.** Proposed: label it "operating profit before depreciation and amortisation", because ESMA (p. 8) says the EBITDA label is accurate only where there is no investing income, and Saher has 180. |
+| 17 | Specified main business activity (raised by ChatGPT review, finding 4) | **Confirmed by the user:** Saher's main business activity is "Sales of packaged food and personal care products to retailers and wholesalers", so it has no specified main business activity (investment returns 255 = 1.4% of revenue; no lending to customers). |
+| 18 | Label for the redefined EBITDA (raised by ChatGPT review, finding 1) | **Decided by the user:** label it "operating profit before depreciation and amortisation". The user first suggested "Adjusted EBITDA"; Claude advised against it (still not true EBITDA under ESMA p. 8 and IFRS 18.43; "Adjusted" implies management adjustments and could pull it into MPM treatment; confusion with Adjusted PAT), and the user accepted the recommendation. The term loan's EBITDA follows the loan agreement. |
 
 ### Pass-or-fail checks
 1. Every statement about IFRS 18, IAS 7, IAS 34, SECP or ICAP has a source with a paragraph or page reference.
@@ -94,7 +94,7 @@ Done when the CFO of Saher could decide the IFRS 18 transition actions from this
 3. Restated profit before tax = 1,510, and profit for the year = 1,060.
 4. Restated operating profit = 1,665 and profit before financing and income taxes = 1,920; every category total reconciles.
 5. Word count of the body is 2,000 to 3,000 words, excluding tables and the reference list.
-6. All decisions in the log are applied (16 confirmed; 17 and 18 pending the user's confirmation). *(Amended after ChatGPT review, finding 19.)*
+6. All 18 decisions in the log are applied. *(Amended after ChatGPT review, finding 19.)*
 7. The paper includes a "points not verified" section and a reference list, followed by the appendix. *(Amended after ChatGPT review, finding 21.)*
 
 ### Graded areas (score out of 10; 10 looks like...)
