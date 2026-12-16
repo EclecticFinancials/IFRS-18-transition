@@ -3,7 +3,7 @@
 **Saher Distributors Limited: Finance Team**\
 **Applies to:** year ending 30 June 2028, with the restated comparative year ending 30 June 2027\
 **Date:** 16 December 2026\
-**Status:** Draft v1, for grading round 1
+**Status:** Draft v2, after grading round 2
 
 *Saher Distributors Limited is a fictional company. All figures are Saher's figures for the year ended 30 June 2026, in Rs million, as supplied. They are used to show how each step works; the real restatement uses the year ending 30 June 2027. Figures marked "illustrative" rest on an assumption and are listed in section 13. This manual must agree with the CFO briefing paper (`Paper/ifrs18-briefing-paper.md`) and its decisions log (`Brief/01-paper-brief.md`). If anything here differs from them, the paper wins: report the difference to the Financial Controller.*
 
@@ -11,7 +11,7 @@
 
 ## How to use this manual
 
-Work through sections 2 to 10 in order. Each step says **who** does it, **what** they do and **when** it must be finished. The role names (Financial Controller, Reporting Accountant, GL Accountant, Treasury Accountant, Tax Accountant) are working titles: replace them with the names of the people who hold those jobs at Saher. The checklist in section 11 repeats every step in one place so the Financial Controller can sign each one off.
+Work through sections 2 to 10 in order. Each step says **who** does it, **what** they do and **when** it must be finished. The role names (Financial Controller, Reporting Accountant, GL Accountant, Treasury Accountant, Tax Accountant) and the month-level deadlines are **proposed – to be confirmed by the CFO**. Once confirmed, replace each role with the name of the person who holds it. The checklist in section 11 repeats every step in one place so the Financial Controller can sign each one off.
 
 Two rules apply throughout:
 
@@ -41,7 +41,7 @@ Because recognition and measurement do not change, every restated statement must
 
 ## 2. Transition timetable
 
-The dates below are planning deadlines for Saher's finance team. The periods and the requirements come from the standard; the deadlines within each month are internal targets for the Financial Controller to confirm.
+The periods and requirements come from the standard. The deadlines and the roles in the "When" and "Who" columns are **proposed – to be confirmed by the CFO**.
 
 | # | When | What | Who | Basis |
 |---|---|---|---|---|
@@ -119,7 +119,7 @@ The GL Accountant must map every ledger account behind each line below to the ca
 Two points need care in the ledger:
 
 - **Exchange differences** follow the category of the item that caused them [IFRS 18.B65]. The 25 relates to a trade payable for stock, so it is operating. If an exchange difference ever arises on a bank loan in foreign currency, it would follow the loan into financing. Refer any such case to the Financial Controller.
-- **WPPF and WWF** stay in operating because only IAS 12 taxes go in the income taxes category [IFRS 18.67]. The IASB has proposed changes for charges that substitute for income taxes (ED/2026/2). The Tax Accountant should report on the outcome before the FY2028 accounts are finalised (see section 13).
+- **WPPF and WWF** stay in operating because only IAS 12 taxes go in the income taxes category [IFRS 18.67]. In December 2026 the IASB proposed that tax charges imposed by a government as a direct substitute for income taxes should go in the income taxes category [IASB ED/2026/2, p. 4, IN1–IN3]. The proposal applies only where the charge and an income tax are mutually exclusive [IASB ED/2026/2, p. 6, Question 1], and it does not mention WPPF or WWF. The Tax Accountant should assess whether either charge could meet that test, and report on the final amendments before the FY2028 accounts are finalised. Until then, keep both in operating (decision 4).
 
 ---
 
@@ -249,7 +249,7 @@ If anyone proposes a new measure for investor material, run it through this test
 | **Adjusted profit after tax (illustrative)** | **1,039** |
 | Effect on non-controlling interests | none (no subsidiaries in the supplied figures) |
 
-**Step N4: Draft the narrative.** The note must explain the measure in words as well as numbers [IFRS 18.123]. Starting wording, to be approved by the Financial Controller:
+**Step N4: Draft the narrative.** The note must explain the measure in words as well as numbers [IFRS 18.123]. **Draft wording – for review:**
 
 > *Adjusted profit after tax is profit for the year excluding the gain on disposal of delivery vehicles, net of its tax effect. Management uses it to show profit from Saher's continuing distribution business without one-off gains on asset disposals. It is management's view of performance and may not be comparable with similarly labelled measures of other entities.*
 
@@ -280,7 +280,7 @@ Saher presents expenses by function, so it must describe the nature of the expen
 
 **Step S3:** Check that each column is no more than its function line (14,400, 1,350 and 620), and record any line outside the operating category that includes these expenses. On the supplied figures there is none.
 
-**Step S4: Describe each function line.** IFRS 18 also requires a qualitative description of the nature of the expenses in each function line [IFRS 18.82]. Draft one sentence per line, using the supplied descriptions. Starting wording for the Reporting Accountant to adapt:
+**Step S4: Describe each function line.** IFRS 18 also requires a qualitative description of the nature of the expenses in each function line [IFRS 18.82]. Draft one sentence per line, using the supplied descriptions. **Draft wording – for review:**
 - *Cost of sales* comprises purchases of goods for resale, freight-in, warehouse costs and inventory write-downs.
 - *Distribution costs* comprise the costs of the delivery fleet, including vehicle depreciation, and sales staff costs.
 - *Administrative expenses* comprise head office staff costs, rent, IT costs and amortisation of software.
@@ -315,7 +315,7 @@ Interest and dividends received and paid must each be presented separately [IAS 
 
 ### Step C1: Change the starting point
 
-On FY2026 figures, the new starting point is 155 higher than the old one. The bridge uses only profit or loss items:
+On FY2026 figures, the new starting point is 155 higher than the old one (operating profit 1,665 − profit before tax 1,510 = 155). The bridge below shows where the 155 comes from, using only profit or loss items:
 
 | | Rs million |
 |---|---:|
@@ -325,6 +325,7 @@ On FY2026 figures, the new starting point is 155 higher than the old one. The br
 | Less: dividends from listed shares | (40) |
 | Less: share of profit of associate | (75) |
 | **New starting point: operating profit** | **1,665** |
+| Change in starting point (1,665 − 1,510) | 155 |
 
 The adjustments that used to start from profit before tax (adding back finance costs, deducting investment income and the associate) are no longer needed in the operating section, because these items are no longer in operating profit.
 
@@ -356,7 +357,7 @@ For each quarterly report in FY2028:
 
 - **Step Q1:** Present the condensed statement of profit or loss in the IFRS 18 order from step R3, with operating profit and profit before financing and income taxes [IFRS 18.C4, 69].
 - **Step Q2:** Give the restated comparative quarter and comparative year-to-date figures from step R6.
-- **Step Q3:** Include the IAS 1 to IFRS 18 reconciliation for the comparative periods, in the format of step R5 [IFRS 18.C5; IAS 34.16A(a)].
+- **Step Q3:** Include the IAS 1 to IFRS 18 reconciliation for the comparative periods, in the format of step R5 [IFRS 18.C5]. IFRS 18.C5 places it within the disclosure that IAS 34.16A(a) already requires when accounting policies or methods change [IAS 34.16A(a)], so put it in the note that explains the change in presentation.
 - **Step Q4:** Include the MPM disclosures for Adjusted profit after tax [IAS 34.16A(m)].
 - **Step Q5:** Present the condensed cash flow statement on the new basis (section 7).
 
@@ -365,6 +366,40 @@ For each quarterly report in FY2028:
 | Q1 FY2028 (quarter ending 30 September 2027) | Quarter ended 30 September 2026 |
 | Q2 FY2028 (quarter and half-year ending 31 December 2027) | Quarter and half-year ended 31 December 2026 |
 | Q3 FY2028 (quarter and nine months ending 31 March 2028) | Quarter and nine months ended 31 March 2027 |
+
+### Worked example: the Q1 FY2028 report (quarter ending 30 September 2027)
+
+No quarterly figures were supplied, so this example shows the steps and the layout, not amounts. Each "[ledger]" cell is filled from the IFRS 18 report layout built in step D3.
+
+**Step 1: Pull both periods from the IFRS 18 layout.** Run the layout for the quarter ending 30 September 2027 (current period) and the quarter ended 30 September 2026 (comparative, restated in step R6).
+
+**Step 2: Present the condensed statement of profit or loss** with the IFRS 18 headings and both required subtotals [IFRS 18.C4, 69]:
+
+| Line item | Quarter ending 30 Sep 2027 | Quarter ended 30 Sep 2026 (restated) |
+|---|---|---|
+| Revenue | [ledger] | [ledger] |
+| Cost of sales | [ledger] | [ledger] |
+| Distribution costs | [ledger] | [ledger] |
+| Administrative expenses | [ledger] | [ledger] |
+| Other operating income | [ledger] | [ledger] |
+| Other operating expenses | [ledger] | [ledger] |
+| **Operating profit** | [subtotal] | [subtotal] |
+| Profit on bank deposits and T-bills; dividends; share of profit of associate | [ledger] | [ledger] |
+| **Profit before financing and income taxes** | [subtotal] | [subtotal] |
+| Interest on running finance and term loan; interest on lease liabilities | [ledger] | [ledger] |
+| **Profit before taxation** | [total] | [total] |
+| Taxation | [ledger] | [ledger] |
+| **Profit for the period** | [total] | [total] |
+
+**Step 3: Prove the comparative.** The restated profit before taxation for the quarter ended 30 September 2026 must equal the figure Saher published for that quarter under IAS 1. Its operating profit must equal the IAS 1 "operating profit" for that quarter less its deposit, T-bill and dividend income: the same test as step R4.
+
+**Step 4: Add the transition note.** Explain the change in presentation and include the step R5 reconciliation for the quarter ended 30 September 2026 [IFRS 18.C5; IAS 34.16A(a)].
+
+**Step 5: Add the MPM note.** Reconcile Adjusted profit after tax for both quarters, with the tax effect of each reconciling item, using the method agreed at T6 [IFRS 18.123; IAS 34.16A(m)].
+
+**Step 6: Present the condensed cash flow statement** starting from operating profit, with interest paid in financing and interest and dividends received in investing (section 7).
+
+**Step 7: Review.** The Financial Controller reviews the report against this list before it is issued.
 
 Three practical points for the quarterly team:
 
@@ -408,7 +443,7 @@ The term loan requires EBITDA of at least 4 times finance costs. The loan agreem
 
 - **Step L1:** By February 2027 (T4), record the agreement's own EBITDA and finance cost definitions.
 - **Step L2:** Each month, calculate cover on both bases and report it to the Financial Controller.
-- **Step L3:** Report at once to the Financial Controller if headroom on either basis falls. The Financial Controller sets the internal alert level; this manual does not set one, because no alert level has been agreed.
+- **Step L3:** Report at once to the Financial Controller if headroom on either basis falls. Any internal alert level is **set by the CFO**; this manual does not set one.
 - **Step L4:** Keep the monthly calculation, the definitions from step L1 and any correspondence on one covenant file, so the auditors can follow how the figure was reached.
 
 Treat the two bases as separate questions. Whether the covenant is met depends only on the loan agreement's own definitions. Whether investors and lenders see lower headroom in Saher's published figures depends on the IFRS 18 basis. The Treasury Accountant's monthly report should show both so that neither question comes as a surprise.
@@ -434,7 +469,7 @@ The Financial Controller signs off each item.
 | 11 | Every report uses "operating profit before depreciation and amortisation" | Reporting Accountant | Each report | ☐ |
 | 12 | MPM note and specified-expenses note drafted | Financial Controller; GL Accountant | Each report from Q1 FY2028 | ☐ |
 | 13 | Q1, Q2 and Q3 FY2028 reports with IFRS 18 headings, reconciliations and MPM disclosures | Reporting Accountant | Oct 2027; Jan 2028; Apr 2028 | ☐ |
-| 14 | Outcome of IASB ED/2026/2 on WPPF and WWF reported | Tax Accountant | Before FY2028 accounts | ☐ |
+| 14 | WPPF and WWF assessed against the "mutually exclusive" test in IASB ED/2026/2, and the final amendments reported | Tax Accountant | Before FY2028 accounts | ☐ |
 | 15 | Covenant cover on both bases reported monthly | Treasury Accountant | Monthly | ☐ |
 | 16 | First IFRS 18 annual accounts issued | Financial Controller | After 30 June 2028 | ☐ |
 
@@ -444,11 +479,27 @@ The Financial Controller signs off each item.
 
 | Term | Meaning in this manual |
 |---|---|
+| Adjusted profit after tax | Profit for the year excluding the gain on disposal of delivery vehicles, net of tax; an MPM; 1,039 on FY2026 figures (illustrative) |
 | Aggregation and disaggregation | Grouping items with shared characteristics and splitting items without them, when the information is material [IFRS 18.41–42] |
 | Comparative year | The year ending 30 June 2027, restated under IFRS 18 and shown beside the first IFRS 18 year |
+| Comparative year-to-date | The cumulative period in the comparative year up to the same quarter-end (for example, the half-year ended 31 December 2026) |
+| Condensed interim financial statements | The shortened statements in a quarterly report prepared under IAS 34 [IAS 34.10] |
+| Covenant | A condition in the term loan agreement; here, EBITDA as defined in the agreement must be at least 4 times finance costs |
+| EBITDA | Used in this manual only for the term loan covenant, as defined in the loan agreement |
+| Exposure draft (ED/2026/2) | An IASB proposal published for comment, not yet a requirement; ED/2026/2 proposes classifying certain tax charges that substitute for income taxes in the income taxes category [IASB ED/2026/2, p. 4] |
 | Financing category | Income and expenses from liabilities that only raise finance, and interest on other liabilities such as leases [IFRS 18.59–61] |
+| Function line | A line in the statement of profit or loss that groups expenses by purpose: cost of sales, distribution costs, administrative expenses |
+| FY2026, FY2027, FY2028 | Saher's financial years ending 30 June 2026, 2027 and 2028 |
+| GL | General ledger: Saher's accounting records, organised by account |
+| Gross profit | Revenue less cost of sales; 3,600 on FY2026 figures; not an MPM [IFRS 18.118(a)] |
+| Headroom | The amount by which the covenant figure is above the minimum; 505 on the old basis and 325 on the IFRS 18 basis (FY2026 figures) |
 | IAS 1 | The standard Saher uses today for presentation; replaced by IFRS 18 |
+| IAS 7 | The standard for the statement of cash flows, amended by IFRS 18 |
+| IAS 8 | The standard on accounting policies and changes; IFRS 18 is applied retrospectively under it [IFRS 18.C2] |
+| IAS 12 | The standard on income taxes; only taxes within it go in the income taxes category [IFRS 18.67] |
 | IAS 34 | The standard for Saher's quarterly (interim) reports |
+| IASB | International Accounting Standards Board, which issues IFRS Accounting Standards |
+| ICAP | Institute of Chartered Accountants of Pakistan |
 | Illustrative | A figure based on an assumption, not supplied data; must be replaced before reporting |
 | Income taxes category | Tax expense and income under IAS 12 only [IFRS 18.67] |
 | Investing category | Income and expenses from associates, cash and cash equivalents, and other assets that generate a return largely independently [IFRS 18.53] |
@@ -458,8 +509,12 @@ The Financial Controller signs off each item.
 | Operating profit before depreciation and amortisation | Operating profit plus depreciation and amortisation; 1,965 on FY2026 figures; not an MPM [IFRS 18.118(b)] |
 | Profit before financing and income taxes | Operating profit plus the investing category; 1,920 on FY2026 figures [IFRS 18.69(b)] |
 | Reconciliation (transition) | The line-by-line comparison of restated IFRS 18 amounts with amounts previously presented under IAS 1 [IFRS 18.C3, C5] |
+| Retrospective application | Restating earlier periods as if IFRS 18 had always applied [IFRS 18.C2] |
+| S.R.O. | Statutory Regulatory Order; SECP's legal notice, here S.R.O. 2444(I)/2025 adopting IFRS 18 [SECP S.R.O. 2444(I)/2025, p. 1] |
+| SECP | Securities and Exchange Commission of Pakistan |
 | Specified expenses | Depreciation, amortisation, employee benefits, impairment and inventory write-downs, disclosed by function line [IFRS 18.83] |
 | Specified main business activity | Investing in particular assets or providing financing to customers as a main business; Saher has neither [IFRS 18.49] |
+| T-bills | Treasury bills: short-term government securities; Saher's profit on them is in investing |
 | WPPF / WWF | Workers' Profit Participation Fund and Workers' Welfare Fund; classified as operating (decision 4) |
 
 ---
@@ -468,17 +523,17 @@ The Financial Controller signs off each item.
 
 1. **Tax rate for Adjusted PAT.** 29.8% is an assumption, not supplied data. The result of 1,039 is illustrative.
 2. **Expense split by function line.** The split of depreciation and employee benefits is illustrative.
-3. **WPPF and WWF.** No ICAP or other Pakistan source was found on whether these charges fall within IAS 12. The IASB exposure draft ED/2026/2 was read only in secondary reports (IAS Plus, DRSC).
+3. **WPPF and WWF.** No ICAP or other Pakistan source was found on whether these charges fall within IAS 12, or whether they could meet the "mutually exclusive" test in IASB ED/2026/2.
 4. **Loan agreement.** Not seen; covenant definitions are not confirmed.
 5. **Interest cash against profit or loss.** The differences (395 against 410; 135 against 140) are not explained by the supplied data.
-6. **IAS 34.16A(a).** Cited through IFRS 18.C5, which refers to it; the text of IAS 34.16A(a) itself was not opened.
-7. **ICAP.** No ICAP publication on IFRS 18 was opened.
-8. **Timetable dates and role names** are planning proposals, not requirements of the standard.
+6. **ICAP.** No ICAP publication on IFRS 18 was opened.
+7. **Timetable dates and role names** are proposed – to be confirmed by the CFO. They are not requirements of the standard.
 
 **Checked against the IFRS Foundation's own text:**
 - IFRS 18 paragraphs 1, 4, 41–43, 47, 49, 52, 53, 59–61, 67, 69, 82, 83, 117, 118, 122, 123, B54, B60, B65, B141, C1–C6 and C8
 - IAS 7 paragraphs 18(b), 20, 31, 33A and 34A
-- IAS 34 paragraphs 10 and 16A(m)
+- IAS 34 paragraphs 10, 16A(a), 16A(m)
+- IASB Exposure Draft ED/2026/2, pages 4 (IN1–IN3) and 6 (Question 1)
 
 ---
 
@@ -490,10 +545,8 @@ The Financial Controller signs off each item.
 3. IFRS Foundation, *IAS 34 Interim Financial Reporting* (2026 issued edition), paragraphs 10 and 16A. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html
 4. Securities and Exchange Commission of Pakistan, *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*, 12 December 2025, p. 1. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
 
-**Secondary sources**
-5. IAS Plus (Deloitte), *Comment deadline: exposure draft on tax charges that substitute for income taxes* (ED/2026/2, published 10 December 2026). https://iasplus.com/en/related/42989?content-type=1024&show-categories=true
-6. DRSC, *IASB proposes amendments to IFRS 18: Presentation of tax charges that substitute for income taxes* (December 2026). https://www.drsc.de/en/news/iasb-proposes-amendments-to-ifrs-18-presentation-of-tax-charges-that-substitute-for-income-taxes/
+5. IASB, *Exposure Draft ED/2026/2 Presentation of Tax Charges that Substitute for Income Taxes (Proposed amendments to IFRS 18)*, December 2026, pages 4 and 6. https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
 
 **Company documents**
-7. Saher Distributors Limited, *IFRS 18 Transition: Briefing Paper for the CFO*, final, 16 December 2026 (`Paper/ifrs18-briefing-paper.md`).
-8. Saher Distributors Limited, *Paper brief and decisions log* (`Brief/01-paper-brief.md`).
+6. Saher Distributors Limited, *IFRS 18 Transition: Briefing Paper for the CFO*, final, 16 December 2026 (`Paper/ifrs18-briefing-paper.md`).
+7. Saher Distributors Limited, *Paper brief and decisions log* (`Brief/01-paper-brief.md`).
