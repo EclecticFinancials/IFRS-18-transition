@@ -3,7 +3,7 @@
 **Saher Distributors Limited: Finance Team**\
 **Applies to:** year ending 30 June 2028, with the restated comparative year ending 30 June 2027\
 **Date:** 16 December 2026\
-**Status:** Draft v3, after grading round 2 and the independent review
+**Status:** Draft v4, after grading round 2 and two independent reviews
 
 *Saher Distributors Limited is a fictional company. All figures are Saher's figures for the year ended 30 June 2026, in Rs million, as supplied. They are used to show how each step works; the real restatement uses the year ending 30 June 2027. Figures marked "illustrative" rest on an assumption and are listed in section 13. This manual must agree with the CFO briefing paper (`Paper/ifrs18-briefing-paper.md`) and its decisions log (`Brief/01-paper-brief.md`). If anything here differs from them, the paper wins: report the difference to the Financial Controller.*
 
@@ -48,13 +48,13 @@ The periods and requirements come from the standard. The deadlines and the roles
 | # | When | What | Who | Basis |
 |---|---|---|---|---|
 | T1 | January 2027 | Approve the line-item mapping (section 4) and set up new GL codes and report mappings, effective from 1 July 2026 | Financial Controller; GL Accountant | IFRS 18.C2 |
-| T2 | January 2027 | Restate Q1 FY2027 (quarter ended 30 September 2026) and Q2 FY2027 (quarter and half-year ended 31 December 2026) on the IFRS 18 basis, and file the workings | Reporting Accountant | IFRS 18.C5 |
+| T2 | January 2027 | Restate Q1 FY2027 (quarter ended 30 September 2026, already reported under IAS 1) and Q2 FY2027 (quarter and half-year ending 31 December 2026, once closed under IAS 1) on the IFRS 18 basis, and file the workings | Reporting Accountant | IFRS 18.C5 |
 | T3 | February 2027 | Collect the split of depreciation and employee benefits by function line from the ledger, to replace the illustrative split | GL Accountant | IFRS 18.83 |
 | T4 | February 2027 | Obtain the term loan agreement and record its EBITDA and finance cost definitions | Treasury Accountant | [Paper, section 8.2] |
 | T5 | April 2027 | Restate Q3 FY2027 (quarter and nine months ended 31 March 2027) | Reporting Accountant | IFRS 18.C5 |
 | T6 | April 2027 | Agree the Adjusted profit after tax definition and the tax-effect method with the CFO and the auditors | Financial Controller; Tax Accountant | IFRS 18.123, B141 |
 | T7 | July–August 2027 | Restate the full year ending 30 June 2027 and prepare the line-by-line reconciliation | Reporting Accountant | IFRS 18.C3 |
-| T8 | August 2027 | Prepare the investor message for the FY2027 results briefing, using the wording approved in the paper | Financial Controller | [Paper, section 1] |
+| T8 | August 2027 | Prepare the investor message for the FY2027 results briefing from the draft message in the paper, once the CFO has approved its wording | Financial Controller | [Paper, section 1] |
 | T9 | October 2027 | Issue the first IFRS 18 quarterly report: Q1 FY2028 (quarter ending 30 September 2027) | Reporting Accountant | IFRS 18.C4–C5; IAS 34.16A(m) |
 | T10 | January 2028 | Issue Q2 FY2028 (quarter and half-year ending 31 December 2027) | Reporting Accountant | IFRS 18.C4–C5 |
 | T11 | April 2028 | Issue Q3 FY2028 (quarter and nine months ending 31 March 2028) | Reporting Accountant | IFRS 18.C4–C5 |
@@ -469,7 +469,7 @@ The Financial Controller signs off each item.
 | 7 | Full FY2027 restated and proved (step R4: profit before tax unchanged) | Reporting Accountant | Aug 2027 | ☐ |
 | 8 | IAS 1 to IFRS 18 reconciliation prepared | Reporting Accountant | Aug 2027 | ☐ |
 | 9 | Cash flow restated (steps C1, C2); interest cash differences reconciled to profit or loss from accrued interest balances: interest paid 395 against expense 410, interest received 135 against income 140 (step C3) | Reporting Accountant; Treasury Accountant | Aug 2027 | ☐ |
-| 10 | Investor message prepared from the paper's approved wording | Financial Controller | Aug 2027 | ☐ |
+| 10 | Investor message prepared from the paper's draft message and approved by the CFO | Financial Controller | Aug 2027 | ☐ |
 | 11 | Every report uses "operating profit before depreciation and amortisation" | Reporting Accountant | Each report | ☐ |
 | 12 | MPM note and specified-expenses note drafted | Financial Controller; GL Accountant | Each report from Q1 FY2028 | ☐ |
 | 13 | Q1, Q2 and Q3 FY2028 reports with IFRS 18 headings, reconciliations and MPM disclosures | Reporting Accountant | Oct 2027; Jan 2028; Apr 2028 | ☐ |
@@ -554,3 +554,4 @@ The Financial Controller signs off each item.
 **Company documents**
 6. Saher Distributors Limited, *IFRS 18 Transition: Briefing Paper for the CFO*, final, 16 December 2026 (`Paper/ifrs18-briefing-paper.md`).
 7. Saher Distributors Limited, *Paper brief and decisions log* (`Brief/01-paper-brief.md`).
+8. Saher Distributors Limited, *Company data*: source figures transcribed from the assignment, pages 1 to 5 (`Brief/saher-company-data.md`).
