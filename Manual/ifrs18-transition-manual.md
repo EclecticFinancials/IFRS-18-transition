@@ -3,7 +3,7 @@
 **Saher Distributors Limited: Finance Team**\
 **Applies to:** year ending 30 June 2028, with the restated comparative year ending 30 June 2027\
 **Date:** 16 December 2026\
-**Status:** Draft v2, after grading round 2
+**Status:** Draft v3, after grading round 2 and the independent review
 
 *Saher Distributors Limited is a fictional company. All figures are Saher's figures for the year ended 30 June 2026, in Rs million, as supplied. They are used to show how each step works; the real restatement uses the year ending 30 June 2027. Figures marked "illustrative" rest on an assumption and are listed in section 13. This manual must agree with the CFO briefing paper (`Paper/ifrs18-briefing-paper.md`) and its decisions log (`Brief/01-paper-brief.md`). If anything here differs from them, the paper wins: report the difference to the Financial Controller.*
 
@@ -12,6 +12,8 @@
 ## How to use this manual
 
 Work through sections 2 to 10 in order. Each step says **who** does it, **what** they do and **when** it must be finished. The role names (Financial Controller, Reporting Accountant, GL Accountant, Treasury Accountant, Tax Accountant) and the month-level deadlines are **proposed – to be confirmed by the CFO**. Once confirmed, replace each role with the name of the person who holds it. The checklist in section 11 repeats every step in one place so the Financial Controller can sign each one off.
+
+"Decision N" in this manual means decision N in the decisions log, `Brief/01-paper-brief.md`. "[Paper, section N]" means that section of the CFO briefing paper, `Paper/ifrs18-briefing-paper.md`.
 
 Two rules apply throughout:
 
@@ -41,23 +43,23 @@ Because recognition and measurement do not change, every restated statement must
 
 ## 2. Transition timetable
 
-The periods and requirements come from the standard. The deadlines and the roles in the "When" and "Who" columns are **proposed – to be confirmed by the CFO**.
+The periods and requirements come from the standard. The deadlines and the roles in the "When" and "Who" columns are **proposed – to be confirmed by the CFO**. All deadlines are future targets set at 16 December 2026; none has been completed yet.
 
 | # | When | What | Who | Basis |
 |---|---|---|---|---|
 | T1 | January 2027 | Approve the line-item mapping (section 4) and set up new GL codes and report mappings, effective from 1 July 2026 | Financial Controller; GL Accountant | IFRS 18.C2 |
 | T2 | January 2027 | Restate Q1 FY2027 (quarter ended 30 September 2026) and Q2 FY2027 (quarter and half-year ended 31 December 2026) on the IFRS 18 basis, and file the workings | Reporting Accountant | IFRS 18.C5 |
 | T3 | February 2027 | Collect the split of depreciation and employee benefits by function line from the ledger, to replace the illustrative split | GL Accountant | IFRS 18.83 |
-| T4 | February 2027 | Obtain the term loan agreement and record its EBITDA and finance cost definitions | Treasury Accountant | Paper, section 8.2 |
+| T4 | February 2027 | Obtain the term loan agreement and record its EBITDA and finance cost definitions | Treasury Accountant | [Paper, section 8.2] |
 | T5 | April 2027 | Restate Q3 FY2027 (quarter and nine months ended 31 March 2027) | Reporting Accountant | IFRS 18.C5 |
 | T6 | April 2027 | Agree the Adjusted profit after tax definition and the tax-effect method with the CFO and the auditors | Financial Controller; Tax Accountant | IFRS 18.123, B141 |
 | T7 | July–August 2027 | Restate the full year ending 30 June 2027 and prepare the line-by-line reconciliation | Reporting Accountant | IFRS 18.C3 |
-| T8 | August 2027 | Prepare the investor message for the FY2027 results briefing, using the wording approved in the paper | Financial Controller | Paper, section 1 |
+| T8 | August 2027 | Prepare the investor message for the FY2027 results briefing, using the wording approved in the paper | Financial Controller | [Paper, section 1] |
 | T9 | October 2027 | Issue the first IFRS 18 quarterly report: Q1 FY2028 (quarter ending 30 September 2027) | Reporting Accountant | IFRS 18.C4–C5; IAS 34.16A(m) |
 | T10 | January 2028 | Issue Q2 FY2028 (quarter and half-year ending 31 December 2027) | Reporting Accountant | IFRS 18.C4–C5 |
 | T11 | April 2028 | Issue Q3 FY2028 (quarter and nine months ending 31 March 2028) | Reporting Accountant | IFRS 18.C4–C5 |
 | T12 | After 30 June 2028 | Issue the first IFRS 18 annual financial statements for the year ending 30 June 2028 | Financial Controller | IFRS 18.C1–C3 |
-| T13 | Monthly from January 2027 | Calculate covenant cover on both bases | Treasury Accountant | Paper, section 8.2 |
+| T13 | Monthly from January 2027 | Calculate covenant cover on both bases | Treasury Accountant | [Paper, section 8.2] |
 
 Saher will **not** adopt IFRS 18 early. This was decided for the CFO paper (decision 14), and the standard allows but does not require early application [IFRS 18.C1].
 
@@ -434,6 +436,8 @@ Each output in this manual needs a preparer and a reviewer who did not prepare i
 
 The term loan requires EBITDA of at least 4 times finance costs. The loan agreement has not been checked, so this is an internal estimate only. It assumes the agreement uses Saher's reported figures with no other adjustments.
 
+**Internal estimate – loan terms not confirmed (Rs million)**
+
 | | Old basis | IFRS 18 basis |
 |---|---:|---:|
 | Loan "EBITDA" | 2,145 | 1,965 |
@@ -464,7 +468,7 @@ The Financial Controller signs off each item.
 | 6 | Adjusted PAT definition and tax-effect method agreed with CFO and auditors; illustrative rate replaced | Financial Controller; Tax Accountant | Apr 2027 | ☐ |
 | 7 | Full FY2027 restated and proved (step R4: profit before tax unchanged) | Reporting Accountant | Aug 2027 | ☐ |
 | 8 | IAS 1 to IFRS 18 reconciliation prepared | Reporting Accountant | Aug 2027 | ☐ |
-| 9 | Cash flow restated; interest and dividend cash reconciled to profit or loss | Reporting Accountant; Treasury Accountant | Aug 2027 | ☐ |
+| 9 | Cash flow restated (steps C1, C2); interest cash differences reconciled to profit or loss from accrued interest balances: interest paid 395 against expense 410, interest received 135 against income 140 (step C3) | Reporting Accountant; Treasury Accountant | Aug 2027 | ☐ |
 | 10 | Investor message prepared from the paper's approved wording | Financial Controller | Aug 2027 | ☐ |
 | 11 | Every report uses "operating profit before depreciation and amortisation" | Reporting Accountant | Each report | ☐ |
 | 12 | MPM note and specified-expenses note drafted | Financial Controller; GL Accountant | Each report from Q1 FY2028 | ☐ |
