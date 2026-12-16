@@ -36,3 +36,11 @@ Done when: a committee member could understand the change and take the listed de
 4. Clarity – a 10 means one message per slide, readable in 20 minutes.
 
 Build the deck, run the checks and give round 1 grades with evidence.
+
+---
+
+## Decisions recorded during the work (added by Claude)
+| # | Question | Decision by the user |
+|---|---|---|
+| D1 | Slide 12: present the paper's section 9 decisions as decisions "for the committee to endorse" | Agreed (round 1) |
+| D2 | Give each decision an owner and a date | Required (round 2 pushback); owners and dates taken from the manual's timetable (T1, T6, T8, T9), labelled "proposed – to be confirmed by the CFO" |
