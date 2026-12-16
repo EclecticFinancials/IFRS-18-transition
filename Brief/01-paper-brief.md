@@ -84,7 +84,7 @@ Done when the CFO of Saher could decide the IFRS 18 transition actions from this
 | 13 | Cash flow statement | Include the IAS 7 changes: indirect method from operating profit; interest paid to financing; interest and dividends received to investing |
 | 14 | Early adoption (added in v3) | Do **not** adopt early. User's reasons: the 2027 comparative year is already under way and needs restating either way; early adoption gives investors no clear benefit; and the finance team needs the time to set up systems, mapping and MPM reconciliations and to agree the covenant position with the bank. |
 | 15 | Tax rate for Adjusted PAT (amended in v3) | 29.8% (450 / 1,510) is Claude's assumption, not a given figure: show it as an assumption, label the result illustrative, list it under "points not verified". |
-| 16 | Specified expenses by function line (added in v3) | Use the given totals. Any split by line item must be illustrative, clearly labelled, and approved by the user before use. |
+| 16 | Specified expenses by function line (added in v3) | Use the given totals. Any split by line item must be illustrative, clearly labelled, and approved by the user before use. **Approved in round 3:** depreciation 280 = cost of sales 60 / distribution 190 / administrative 30; employee benefits 1,150 = cost of sales 250 / distribution 550 / administrative 350; labelled illustrative. |
 
 ### Pass-or-fail checks
 1. Every statement about IFRS 18, IAS 7, IAS 34, SECP or ICAP has a source with a paragraph or page reference.

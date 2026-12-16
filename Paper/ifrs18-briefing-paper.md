@@ -3,7 +3,7 @@
 **Saher Distributors Limited**
 **Prepared for:** Chief Financial Officer
 **Date:** 16 December 2026
-**Status:** Draft v2, after grading round 2
+**Status:** Draft v3, after grading round 3
 
 *Saher Distributors Limited is a fictional company. All figures are the company's figures for the year ended 30 June 2026, in Rs million, as supplied. Restated figures show how that year would look under IFRS 18; they are an illustration, not the actual comparative year. Any figure that depends on an assumption is labelled "illustrative" and listed in section 10.*
 
@@ -96,7 +96,7 @@ All income and expenses are classified in one of five categories: operating, inv
 
 - **Operating** is the residual category [IFRS 18.52].
 - **Investing** covers income and expenses from associates, from cash and cash equivalents, and from other assets that generate a return largely independently of the company's other resources [IFRS 18.53].
-- **Financing** covers all income and expenses from liabilities that only raise finance, such as bank loans and running finance [IFRS 18.59(a), 60]. It also covers interest expense on other liabilities, such as lease liabilities, when that interest is identified under another standard [IFRS 18.59(b), 61(a)].
+- **Financing** covers all income and expenses from liabilities that only raise finance, such as bank loans and running finance [IFRS 18.59(a), 60]. It also covers interest expense on other liabilities. IFRS 18 gives lease liabilities as an example, with interest on them classified in financing [IFRS 18.59(b), 61(a), B53(c), B54(c)].
 - **Income taxes** covers only tax expense and tax income under IAS 12 [IFRS 18.67].
 
 ### 6.2 Two new required subtotals
@@ -116,17 +116,24 @@ All MPMs go in a single note [IFRS 18.122]. For each one, the note gives a descr
 
 Saher presents expenses by function, and may continue to do so. It must then describe the nature of the expenses in each function line [IFRS 18.82]. It must also disclose, in a single note, the totals of depreciation, amortisation, employee benefits, impairment and inventory write-downs, and the amount of each included in each line item [IFRS 18.83].
 
-Saher's totals and their known location:
+The totals are Saher's supplied figures. The location of amortisation and inventory write-downs comes from the supplied line descriptions. The split of depreciation and employee benefits by line is **illustrative**: it was agreed for this paper only and must be replaced with ledger data.
 
-| Specified expense | Total | Where the supplied data places it |
-|---|---:|---|
-| Depreciation | 280 | Includes depreciation of vehicles in distribution costs; split by line not supplied |
-| Amortisation | 20 | Administrative expenses (amortisation of software) |
-| Employee benefits | 1,150 | Sales staff in distribution, head office staff in administrative; split not supplied |
-| Inventory write-downs | 45 | Cost of sales |
-| Impairment (IAS 36) | none supplied | none |
+**Illustrative specified-expenses note (Rs million)**
 
-The split of depreciation and employee benefits by line item is needed for the note and is not yet available (see section 10).
+| Specified expense | Cost of sales | Distribution costs | Administrative expenses | Total |
+|---|---:|---:|---:|---:|
+| Depreciation | 60* | 190* | 30* | 280 |
+| Amortisation | | | 20 | 20 |
+| Employee benefits | 250* | 550* | 350* | 1,150 |
+| Inventory write-downs | 45 | | | 45 |
+| Impairment (IAS 36) | | | | none |
+| **Total specified expenses** | **355** | **740** | **400** | **1,495** |
+| Other expenses in the line | 14,045 | 610 | 220 | 14,875 |
+| **Line item as presented** | **14,400** | **1,350** | **620** | **16,370** |
+
+\* Illustrative split, not supplied data.
+
+On the illustrative split, most of Saher's people costs and depreciation would sit in distribution. A note in this form lets investors compare Saher with distributors that present expenses by nature.
 
 ### 6.5 Cash flow statement (IAS 7)
 
@@ -250,7 +257,7 @@ Total cash flow is unchanged.
 **Actions to start now:**
 
 5. **Capture data for the comparative year** from 1 July 2026, including the quarter ended 30 September 2026. Split other income, other expenses and finance costs in the ledger by IFRS 18 category.
-6. **Collect the split of depreciation and employee benefits by function line** for the specified-expenses note [IFRS 18.83].
+6. **Replace the illustrative split** of depreciation and employee benefits in section 6.4 with ledger data for the specified-expenses note [IFRS 18.83].
 7. **Monitor the covenant internally** on the IFRS 18 basis each month.
 8. **Plan the first IFRS 18 quarterly report** (quarter ending 30 September 2027), with the headings and reconciliations it needs [IFRS 18.C4–C5].
 9. **Brief the audit committee and the auditors** early, especially on the MPM note and the EBITDA label.
@@ -260,14 +267,13 @@ Total cash flow is unchanged.
 ## 10. Points not verified
 
 1. **Tax rate for Adjusted PAT.** The 29.8% rate is an assumption derived from Saher's total tax charge, not a supplied figure, so the result of 1,039 is illustrative.
-2. **Split of depreciation (280) and employee benefits (1,150) by function line.** Not supplied, so the IFRS 18.83 note cannot be completed. The location of amortisation in administrative expenses and of inventory write-downs in cost of sales comes from the supplied descriptions.
-3. **WPPF and WWF outside IAS 12.** IFRS 18.67 was checked. No Pakistan-specific source (for example, ICAP guidance) was found that confirms WPPF and WWF are outside IAS 12. Their treatment in operating is the user's decision.
-4. **Lease interest.** IFRS 18.59(b) and 61(a) were checked. The application guidance in Appendix B on lease liabilities was not opened.
-5. **Interim MPM disclosures.** The requirement to give MPM disclosures in interim reports is stated in EY guidance. The IAS 34 paragraph was not checked against IAS 34 itself, so this paper makes no claim about it.
-6. **ICAP.** No ICAP publication on IFRS 18 was opened.
-7. **Saher's loan agreement** was not available. The covenant analysis assumes the covenant uses EBITDA as Saher reports it.
+2. **Split of depreciation (280) and employee benefits (1,150) by function line.** Not supplied. The split in section 6.4 is illustrative and was approved for this paper only. It must be replaced with ledger data before the IFRS 18.83 note is prepared. The location of amortisation in administrative expenses and of inventory write-downs in cost of sales comes from the supplied descriptions.
+3. **WPPF and WWF outside IAS 12.** IFRS 18.67 was checked. No Pakistan-specific source (for example, ICAP guidance) was found that confirms WPPF and WWF are outside IAS 12. Their treatment in operating is the user's decision. The IASB was still discussing how charges that are not IAS 12 income taxes should be presented under IFRS 18 in June 2026 [IFRS Foundation, IASB agenda paper 12, June 2026], so Saher should track the outcome.
+4. **Interim MPM disclosures.** The requirement to give MPM disclosures in interim reports is stated in EY guidance. The IAS 34 paragraph was not checked against IAS 34 itself, so this paper makes no claim about it.
+5. **ICAP.** No ICAP publication on IFRS 18 was opened.
+6. **Saher's loan agreement** was not available. The covenant analysis assumes the covenant uses EBITDA as Saher reports it.
 
-**Checked against the IFRS Foundation's own text:** IFRS 18 paragraphs 1, 4, 47, 49, 52, 53, 59, 60, 61, 67, 69, 82, 83, 117, 118, 122, 123, B65, C1–C5 and C8, and IAS 7 paragraphs 18(b), 20, 33A and 34A.
+**Checked against the IFRS Foundation's own text:** IFRS 18 paragraphs 1, 4, 47, 49, 52, 53, 59, 60, 61, 67, 69, 82, 83, 117, 118, 122, 123, B53, B54, B65, C1–C5 and C8, and IAS 7 paragraphs 18(b), 20, 33A and 34A.
 
 ---
 
@@ -278,13 +284,14 @@ Total cash flow is unchanged.
 2. IFRS Foundation, *IAS 7 Statement of Cash Flows* (as amended by IFRS 18), paragraphs 18(b), 20, 33A and 34A. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
 3. IFRS Foundation, *IFRS 18 standard page* (summary of the main changes). https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/
 4. IFRS Foundation, *IFRS 18 subtotals and categories webinar slides*, slide 6. https://ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-18/subtotals-and-categories-webinar-slides.pdf
-5. Securities and Exchange Commission of Pakistan, *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*, 12 December 2025, p. 1. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
+5. IFRS Foundation, *IASB agenda paper 12: Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 (IFRS 18)*, June 2026, p. 1. https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf
+6. Securities and Exchange Commission of Pakistan, *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*, 12 December 2025, p. 1. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
 
 **Secondary sources**
-6. IAS Plus (Deloitte), *IFRS 18 Presentation and Disclosure in Financial Statements* (history: issued 9 April 2024). https://www.iasplus.com/en/standards/ifrs/ifrs-18
-7. ESMA, *Public Statement on IFRS 18* (February 2026). https://www.esma.europa.eu/node/227760
-8. EFU General Insurance Limited, *Third Quarter Report 2026* (note on S.R.O. 2444(I)/2025). https://efuinsurance.com/resource/financials/financial-reports/3rd_qtr_2026.pdf
-9. EY, *Applying IFRS: A closer look at IFRS 18* (July 2025). https://www.ey.com/content/dam/ey-unified-site/ey-com/en-sg/services/assurance/documents/ey-sg-applying-ifrs-a-closer-look-at-ifrs-18-07-2025.pdf
+7. IAS Plus (Deloitte), *IFRS 18 Presentation and Disclosure in Financial Statements* (history: issued 9 April 2024). https://www.iasplus.com/en/standards/ifrs/ifrs-18
+8. ESMA, *Public Statement on IFRS 18* (February 2026). https://www.esma.europa.eu/node/227760
+9. EFU General Insurance Limited, *Third Quarter Report 2026* (note on S.R.O. 2444(I)/2025). https://efuinsurance.com/resource/financials/financial-reports/3rd_qtr_2026.pdf
+10. EY, *Applying IFRS: A closer look at IFRS 18* (July 2025). https://www.ey.com/content/dam/ey-unified-site/ey-com/en-sg/services/assurance/documents/ey-sg-applying-ifrs-a-closer-look-at-ifrs-18-07-2025.pdf
 
 ---
 
@@ -304,6 +311,6 @@ Total cash flow is unchanged.
 | Dividends from listed shares | 40 | Investing | IFRS 18.53 | Confirmed by user |
 | Share of profit of associate (30%) | 75 | Investing | IFRS 18.53 | Required |
 | Interest on running finance and term loan | (350) | Financing | IFRS 18.59(a), 60 | Required |
-| Interest on lease liabilities | (60) | Financing | IFRS 18.59(b), 61(a) | Required |
+| Interest on lease liabilities | (60) | Financing | IFRS 18.59(b), 61(a), B54(c) | Required |
 | Taxation | (450) | Income taxes | IFRS 18.67 | Required |
 | **Check: profit before tax** | **1,510** | | 1,665 + 255 − 410 | |
